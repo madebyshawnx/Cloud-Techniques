@@ -100,7 +100,6 @@ This SOP outlines the steps to create and connect to a virtual machine in AWS, e
 - Upload your private key to decrypt the password.
 
 **Step 9: Download Remote Desktop File** [5:07](https://loom.com/share/9a034b9d77f143d18157d71631305b02?t=307)
-![image alt](https://github.com/madebydxgxt/Cloud-Techniques/blob/main/Labs/001-aws-ec2-launch-windows-vm-rdp/artifacts/9.jpg?raw=true)
 
 - Download the remote desktop file.
 - Open the file and enter the decrypted password.
